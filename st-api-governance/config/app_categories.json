@@ -1,0 +1,20 @@
+{
+  "_comment": "Maps known app name patterns to governance categories. Used by the classify step.",
+  "AI CSR": [
+    "chiirp", "avoca", "hatch", "sameday", "broccoli",
+    "netic", "lace", "justcall", "smith", "xapp",
+    "blaire", "cxc", "zyratalk", "structurely", "adminify",
+    "tradesly", "revin", "free2grow"
+  ],
+  "Marketing": [
+    "podium", "scorpion", "reputation", "broadly", "birdeye",
+    "signpost", "stickyreviews", "reviewwave"
+  ],
+  "Scheduling": [
+    "serviceminder", "workiz", "fieledge", "jobber",
+    "samsara", "motive", "azuga"
+  ],
+  "Payments": [
+    "wisetack", "hearth", "payzer", "clearent", "nmi"
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "AI CSR": {
+    "description": "AI-powered customer service representatives that answer calls and book jobs",
+    "allowed_scopes": [
+      "appointments:read",
+      "appointments:write",
+      "bookings:read",
+      "bookings:write",
+      "customers:read",
+      "customers:write",
+      "customers-locations:read",
+      "customers-locations:write",
+      "jobs:read",
+      "jobs:write",
+      "job-types:read",
+      "business-units:read",
+      "campaigns:read",
+      "call-logs:read",
+      "technician-schedules:read",
+      "dispatch:read"
+    ],
+    "requires_justification": [
+      "invoices:read",
+      "estimates:read",
+      "memberships:read"
+    ],
+    "always_denied": [
+      "payroll:read",
+      "payroll:write",
+      "pricebook:write",
+      "reports:read",
+      "accounting:read",
+      "accounting:write",
+      "inventory:write",
+      "employees:write"
+    ]
+  },
+  "Marketing": {
+    "description": "Marketing automation, reputation management, and customer engagement",
+    "allowed_scopes": [
+      "customers:read",
+      "customers-locations:read",
+      "jobs:read",
+      "campaigns:read",
+      "campaigns:write",
+      "call-logs:read",
+      "reviews:read",
+      "reviews:write",
+      "memberships:read"
+    ],
+    "requires_justification": [
+      "invoices:read",
+      "estimates:read"
+    ],
+    "always_denied": [
+      "payroll:read",
+      "payroll:write",
+      "employees:write",
+      "accounting:write",
+      "pricebook:write"
+    ]
+  },
+  "Scheduling": {
+    "description": "Scheduling optimization, dispatch, and field operations tools",
+    "allowed_scopes": [
+      "appointments:read",
+      "appointments:write",
+      "jobs:read",
+      "jobs:write",
+      "technician-schedules:read",
+      "technician-schedules:write",
+      "dispatch:read",
+      "dispatch:write",
+      "business-units:read",
+      "customers:read",
+      "customers-locations:read"
+    ],
+    "requires_justification": [
+      "employees:read",
+      "payroll:read"
+    ],
+    "always_denied": [
+      "accounting:write",
+      "pricebook:write",
+      "payroll:write"
+    ]
+  },
+  "Payments": {
+    "description": "Payment processing and financial integrations",
+    "allowed_scopes": [
+      "invoices:read",
+      "invoices:write",
+      "payments:read",
+      "payments:write",
+      "customers:read",
+      "jobs:read",
+      "estimates:read"
+    ],
+    "requires_justification": [
+      "accounting:read",
+      "memberships:read"
+    ],
+    "always_denied": [
+      "payroll:write",
+      "employees:write",
+      "pricebook:write",
+      "dispatch:write"
+    ]
+  }
+}
